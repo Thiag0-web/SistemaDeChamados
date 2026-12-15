@@ -70,9 +70,12 @@ namespace SistemaDeChamados.Application.Services
         }
 
         private Chamado BuscarChamadoObrigatorio(Guid idChamado)
-        { 
-            return _chamadoRepository.BuscarPorId(idChamado) 
-                ?? throw new KeyNotFoundException("Chamado não encontrado."); 
+        {
+            Chamado? chamado = _chamadoRepository.BuscarPorId(idChamado);
+            if (chamado is null)
+                throw new KeyNotFoundException("Chamado não encontrado.");
+
+            return chamado;
         }
     }
 }
