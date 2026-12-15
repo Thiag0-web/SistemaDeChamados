@@ -85,8 +85,6 @@ dotnet build
 dotnet run --project src/SistemaDeChamados.ConsoleApp
 ```
 
-*(Ou abra o arquivo `SistemaDeChamados.sln` no Visual Studio, defina `SistemaDeChamados.ConsoleApp` como projeto de inicialização e pressione **F5**.)*
-
 \---
 
 ## Uso de Ferramentas de IA
@@ -96,6 +94,4 @@ Em conformidade com as diretrizes da disciplina, este projeto contou com o apoio
 \---
 
 **Autor:** Thiago Oliveira da Rocha
-
-
 
